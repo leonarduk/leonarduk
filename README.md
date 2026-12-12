@@ -24,7 +24,7 @@ Ask it about my career or any project in my GitHub — it reads both, and says w
 - [local-github-runner](https://github.com/leonarduk/local-github-runner) *(public)* — ephemeral, containerised, self-hosted GitHub Actions runners for private repos, to avoid burning through Actions minutes
 
 **AllotMint** — serverless investment tracking platform
-- [allotmint](https://github.com/leonarduk/allotmint) *(private)* — React frontend, FastAPI backend, portfolio analytics
+- [NestFeather](https://github.com/leonarduk/NestFeather) *(private)* — (Was allotmint) React frontend, FastAPI backend, portfolio analytics
 - [allotmint-pro](https://github.com/leonarduk/allotmint-pro) *(private)* — screener, risk/VaR, compliance, allowances, and AWS deploy infra
 - [allotmint-mcp](https://github.com/leonarduk/allotmint-mcp) — Spring Boot MCP server exposing the AllotMint API
 
