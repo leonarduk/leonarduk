@@ -23,10 +23,8 @@ Ask it about my career or any project in my GitHub — it reads both, and says w
 - [doodlebug](https://github.com/leonarduk/doodlebug) *(private)* — CLI tool that audits a website against a QA plan specified in YAML — it will be split into open core later
 - [local-github-runner](https://github.com/leonarduk/local-github-runner) *(public)* — ephemeral, containerised, self-hosted GitHub Actions runners for private repos, to avoid burning through Actions minutes
 
-**AllotMint** — serverless investment tracking platform
-- [NestFeather](https://github.com/leonarduk/NestFeather) *(private)* — (Was allotmint) React frontend, FastAPI backend, portfolio analytics
-- [allotmint-pro](https://github.com/leonarduk/allotmint-pro) *(private)* — screener, risk/VaR, compliance, allowances, and AWS deploy infra
-- [allotmint-mcp](https://github.com/leonarduk/allotmint-mcp) — Spring Boot MCP server exposing the AllotMint API
+**NestFeather** — local-first UK household investment tracker
+- [NestFeather](https://github.com/leonarduk/NestFeather) *(public)* — (Was allotmint) local-first UK household investment tracker: ISAs, SIPPs, pensions and retirement planning. FastAPI, React, TypeScript and Electron.
 
 **Other**
 - [sing-attune](https://github.com/leonarduk/sing-attune) *(private)*  — Windows desktop app for choir singers; real-time pitch detection against a MusicXML score using CUDA/torchcrepe, with WebSocket streaming and a Web Audio API frontend
