@@ -24,7 +24,8 @@ Ask it about my career or any project in my GitHub — it reads both, and says w
 - [local-github-runner](https://github.com/leonarduk/local-github-runner) *(public)* — ephemeral, containerised, self-hosted GitHub Actions runners for private repos, to avoid burning through Actions minutes
 
 **NestFeather** — local-first UK household investment tracker
-- [NestFeather](https://github.com/leonarduk/NestFeather) *(public)* — (Was allotmint) local-first UK household investment tracker: ISAs, SIPPs, pensions and retirement planning. FastAPI, React, TypeScript and Electron.
+- [NestFeather](https://github.com/leonarduk/NestFeather) *(public)* — tagged releases of the tracker, exported from NestFeather-DEV. Local-first UK household investment tracker: ISAs, SIPPs, pensions and retirement planning. FastAPI, React, TypeScript and Electron.
+- [NestFeather-DEV](https://github.com/leonarduk/NestFeather-DEV) *(private)* — (Was allotmint) where NestFeather development happens; tagged releases are exported from it as a snapshot to the public NestFeather repo
 
 **Other**
 - [sing-attune](https://github.com/leonarduk/sing-attune) *(private)*  — Windows desktop app for choir singers; real-time pitch detection against a MusicXML score using CUDA/torchcrepe, with WebSocket streaming and a Web Audio API frontend
