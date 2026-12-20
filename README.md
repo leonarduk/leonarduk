@@ -28,7 +28,7 @@ Ask it about my career or any project in my GitHub — it reads both, and says w
 - [NestFeather-DEV](https://github.com/leonarduk/NestFeather-DEV) *(private)* — (Was allotmint) where NestFeather development happens; tagged releases are exported from it as a snapshot to the public NestFeather repo
 
 **FriendButlr** — a local-first notebook for keeping in touch with the people who matter
-- [Website](https://leonarduk.github.io/FriendButlr/) — what it does, a getting-started guide, privacy policy and release notes, in English, German, Spanish, French and Portuguese
+- [Website](https://leonarduk.github.io/FriendButlr/) — what it does, a getting-started guide and release notes, with the privacy policy in English, German, Spanish, French and Portuguese
 - [FriendButlr](https://github.com/leonarduk/FriendButlr) *(public)* — the website and public release notes, plus a free MCP server so an AI assistant can work with your notebook
 - [FriendButlr-DEV](https://github.com/leonarduk/FriendButlr-DEV) *(private)* — where development happens. React, TypeScript and Dexie, shipped as an Android app (Capacitor) and a Windows app (Electron). Everything stays on your device: no account, no server. Coming to Google Play and the Microsoft Store, with a free trial and then a one-off purchase
 
