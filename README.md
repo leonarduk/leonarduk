@@ -32,6 +32,9 @@ Ask it about my career or any project in my GitHub — it reads both, and says w
 - [FriendButlr](https://github.com/leonarduk/FriendButlr) *(public)* — the website and public release notes, plus a free MCP server so an AI assistant can work with your notebook
 - [FriendButlr-DEV](https://github.com/leonarduk/FriendButlr-DEV) *(private)* — where development happens. React, TypeScript and Dexie, shipped as an Android app (Capacitor) and a Windows app (Electron). Everything stays on your device: no account, no server. Coming to Google Play and the Microsoft Store, with a free trial and then a one-off purchase
 
+**RagAndNoBull** — question answering over public documents that shows its evidence
+- [RagAndNoBull](https://github.com/leonarduk/RagAndNoBull) *(public)* — a RAG service designed to cite its sources, refuse what they can't support, and measure its own accuracy. Python, SQLite and Ollama, with no RAG framework. Work in progress: ingestion, retrieval and a retrieval eval are built; cited answers and refusals come next. The [wiki](https://github.com/leonarduk/RagAndNoBull/wiki) explains how each part works
+
 **Other**
 - [sing-attune](https://github.com/leonarduk/sing-attune) *(private)*  — Windows desktop app for choir singers; real-time pitch detection against a MusicXML score using CUDA/torchcrepe, with WebSocket streaming and a Web Audio API frontend
 
